@@ -74,3 +74,9 @@ Crear enlace simbólico en public/storage
 php artisan storage:link
 
 Reconstruir `.env`
+
+Arrancamos servidor
+
+`php artisan serve`
+
+# Manual de usuario
