@@ -19,7 +19,7 @@ Plataforma para gestión de reserva de clases y gestión interna de centros depo
 
 La aplicación permitirá a los usuarios registrase y loguearse. Estos usuarios podrán reservar clase en tramos horarios establecidos previamente por el propietario del centro deportivo. Los usuarios tendrán sus perfiles donde pondrán tener sus datos personales, marcas personales y objetivos.
 
-# Objetivos generales
+# 3. Objetivos generales
 
 Como administrador establecer franjas horarias para reservar clases, control total de los usuarios, gestión interna de los pagos, etc.
 
@@ -31,13 +31,13 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 	- Alumnos: "iniciar sesión", "cerrar sesión", "reservar clase", "eliminar reserva de clase", "editar perfil personal", "borrar perfil personal", "ver a otro usuario".
 	- Administrador: "iniciar sesión", "cerrar sesión", "editar un perfil", "borrar una cuenta", "buscar usuarios", "ver a otro usuario", "ver pagos facturados".
 
-# Elemento innovación
+# 4. Elemento innovación
 
 * Pasarela de pago con Laravel Cashier a través de API de Stripe
 * Mensajería instantánea a través de Laravel echo y soportado en la API de Pusher para el sistema de notificaciones.
 * Administración de clases a través de FullCalendarJS en comunicación con Livewire.
 
-# Instrucciones de instalación
+# 5. Instrucciones de instalación
 
 ## Requisitos
 
@@ -81,4 +81,4 @@ Arrancamos servidor
 
 `php artisan serve`
 
-# Manual de usuario
+# 6. Manual de usuario
