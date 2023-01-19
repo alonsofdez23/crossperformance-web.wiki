@@ -82,3 +82,15 @@ Arrancamos servidor
 `php artisan serve`
 
 # 6. Manual de usuario
+
+## Landing page
+
+Página de inicio desde donde poder iniciar sesión o registrarse.
+
+<img width="1274" alt="Captura de pantalla 2023-01-19 a las 18 58 53" src="https://user-images.githubusercontent.com/1103229/213524335-93b30bff-7a4d-432a-bc79-e2a2fe54510f.png">
+
+## Dashboard
+
+Menú inicial donde se muestra las secciones de la aplicación.
+
+<img width="1274" alt="Captura de pantalla 2023-01-19 a las 19 04 02" src="https://user-images.githubusercontent.com/1103229/213524823-d9c65b50-dd50-4413-bfdf-b3895c8cb24d.png">
