@@ -34,10 +34,12 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 # Elemento innovación
 
 * Pasarela de pago con Laravel Cashier a través de API de Stripe
-* Mensajería instantanea a través de Laravel echo y soportado en la API de Pusher para el sistema de notificaciones.
-* Administración de clases a traves de FullCalendarJS en comunicación con Livewire.
+* Mensajería instantánea a través de Laravel echo y soportado en la API de Pusher para el sistema de notificaciones.
+* Administración de clases a través de FullCalendarJS en comunicación con Livewire.
 
 # Instrucciones de instalación
+
+## Requisitos
 
 * PHP 8.0.22
 * Composer 2.2.9
