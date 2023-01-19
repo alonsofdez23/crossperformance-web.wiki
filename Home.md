@@ -11,11 +11,11 @@
 9. Dificultades encontradas
 10. Conclusiones
 
-# Descripción general del proyecto
+# 1. Descripción general del proyecto
 
 Plataforma para gestión de reserva de clases y gestión interna de centros deportivos.
 
-# Funcionalidad principal de la aplicación
+# 2. Funcionalidad principal de la aplicación
 
 La aplicación permitirá a los usuarios registrase y loguearse. Estos usuarios podrán reservar clase en tramos horarios establecidos previamente por el propietario del centro deportivo. Los usuarios tendrán sus perfiles donde pondrán tener sus datos personales, marcas personales y objetivos.
 
