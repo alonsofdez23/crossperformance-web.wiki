@@ -100,3 +100,15 @@ Menú inicial donde se muestra las secciones de la aplicación.
 Listado de clases ordenados por horas y paginados por días. En cada hora de clase aparecerá el monitor que la imparte, número de plazas disponibles y entrenamiento vinculado a este si lo tuviera. Se listan los atletas apuntados a cada clase con sus respectivos avatares y tiene un botón dinámico que dejará apuntarse a los atletas si hay vacantes en la clase y si aún no ha comenzado o pasado la clase.
 
 <img width="1274" alt="Captura de pantalla 2023-01-19 a las 23 44 08" src="https://user-images.githubusercontent.com/1103229/213579260-04b491ef-b853-488f-ac80-84bde0e8a0d9.png">
+
+## Chat
+
+Mensajería instantánea disponible para todos los usuarios registrados en la aplicación. Los monitores y administradores podrán ver el email de los usuarios mientras que el resto solo verán el nombre aunque podrán buscar y filtrar los usuarios por su email si lo conocen.
+
+<img width="1274" alt="Captura de pantalla 2023-01-19 a las 19 53 10" src="https://user-images.githubusercontent.com/1103229/213580202-09201769-13b1-4b2b-ab18-61ad636507f4.png">
+
+## Pagos
+
+Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago y verlos listado con la opción de utilizar como predeterminado uno de ellos. Y por último un listado de todas las facturas de sus correspondientes pagos.
+
+![localhost_8000_billing](https://user-images.githubusercontent.com/1103229/213580422-09e021d1-c08e-45ea-8a5e-87fb911c49bc.png)
