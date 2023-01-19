@@ -94,3 +94,9 @@ Página de inicio desde donde poder iniciar sesión o registrarse.
 Menú inicial donde se muestra las secciones de la aplicación.
 
 <img width="1274" alt="Captura de pantalla 2023-01-19 a las 19 04 02" src="https://user-images.githubusercontent.com/1103229/213524823-d9c65b50-dd50-4413-bfdf-b3895c8cb24d.png">
+
+## Clases
+
+Listado de clases ordenados por horas y paginados por días. En cada hora de clase aparecerá el monitor que la imparte, número de plazas disponibles y entrenamiento vinculado a este si lo tuviera. Se listan los atletas apuntados a cada clase con sus respectivos avatares y tiene un botón dinámico que dejará apuntarse a los atletas si hay vacantes en la clase y si aún no ha comenzado o pasado la clase.
+
+<img width="1274" alt="Captura de pantalla 2023-01-19 a las 23 44 08" src="https://user-images.githubusercontent.com/1103229/213579260-04b491ef-b853-488f-ac80-84bde0e8a0d9.png">
