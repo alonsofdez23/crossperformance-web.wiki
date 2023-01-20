@@ -119,4 +119,4 @@ Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago 
 
 #  7. Diagrama
 
-![CrossPerformanceSinFondo](https://user-images.githubusercontent.com/1103229/213762857-4c960ddd-17cb-42af-8244-9119b9a82186.png)
+![CrossPerformanceSinFondo](https://user-images.githubusercontent.com/1103229/213762946-185e17de-2100-47b6-be1f-79d504ad9b5b.png)
