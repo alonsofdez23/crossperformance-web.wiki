@@ -109,7 +109,8 @@ Listado de clases ordenados por horas y paginados por días. En cada hora de cla
 
 Mensajería instantánea disponible para todos los usuarios registrados en la aplicación. Los monitores y administradores podrán ver el email de los usuarios mientras que el resto solo verán el nombre aunque podrán buscar y filtrar los usuarios por su email si lo conocen.
 
-<img width="1274" alt="Captura de pantalla 2023-01-19 a las 19 53 10" src="https://user-images.githubusercontent.com/1103229/213580202-09201769-13b1-4b2b-ab18-61ad636507f4.png">
+<img width="1274" alt="Captura de pantalla 2023-01-20 a las 18 07 33" src="https://user-images.githubusercontent.com/1103229/213760790-bca6edce-1f4e-4c48-964d-0ceabe370090.png">
+
 
 ## Pagos
 
