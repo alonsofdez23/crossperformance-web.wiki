@@ -111,8 +111,6 @@ Mensajería instantánea disponible para todos los usuarios registrados en la ap
 
 <img width="1274" alt="Captura de pantalla 2023-01-20 a las 18 08 58" src="https://user-images.githubusercontent.com/1103229/213761073-4cce9fa2-41c0-4225-99b0-ef1bb53a5497.png">
 
-
-
 ## Pagos
 
 Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago y verlos listado con la opción de utilizar como predeterminado uno de ellos. Y por último un listado de todas las facturas de sus correspondientes pagos.
@@ -121,5 +119,4 @@ Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago 
 
 #  7. Diagrama
 
-![CrossPerformance](https://user-images.githubusercontent.com/1103229/213757079-df308434-e6ad-4ec8-a2a9-660f208fb832.png)
-
+![CrossPerformanceSinFondo](https://user-images.githubusercontent.com/1103229/213762857-4c960ddd-17cb-42af-8244-9119b9a82186.png)
