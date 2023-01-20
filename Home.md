@@ -49,37 +49,41 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 
 ## Instalación
 
-Clonar repositorio
+* Clonar repositorio
 
 `git clone https://github.com/alonsofdez23/cross-performance.git`
 
-Instalar paquetes composer
+* Instalar paquetes composer
 
 `composer install`
 
-Instalar paquetes npm y aplicarlos
+* Instalar paquetes npm y aplicarlos
 
 `npm install`
 
 `npm run dev`
 
-Generar key
+* Generar key
 
 `php artisan key:generate`
 
-Aplicar migraciones
+* Aplicar migraciones
 
 `php artisan migrate`
 
-Crear enlace simbólico en public/storage
+* Crear enlace simbólico en public/storage
 
-php artisan storage:link
+`php artisan storage:link`
 
-Reconstruir `.env`
+* Reconstruir `.env`
 
-Arrancamos servidor
+* Arrancamos servidor
 
 `php artisan serve`
+
+* Activamos el sistema de cola para que funcione en las notificaciones implementadas
+
+`php artisan queue:work`
 
 # 6. Manual de usuario
 
