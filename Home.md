@@ -112,3 +112,7 @@ Mensajería instantánea disponible para todos los usuarios registrados en la ap
 Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago y verlos listado con la opción de utilizar como predeterminado uno de ellos. Y por último un listado de todas las facturas de sus correspondientes pagos.
 
 ![localhost_8000_billing](https://user-images.githubusercontent.com/1103229/213580422-09e021d1-c08e-45ea-8a5e-87fb911c49bc.png)
+
+#  7. Diagrama
+
+![CrossPerformance](https://user-images.githubusercontent.com/1103229/213755107-9d9c2db3-6f65-43b7-8680-f2c2a334b266.png)
