@@ -135,6 +135,18 @@ Calendario donde definir horarios de clases impartidas o borrar estas. Asignaci�
 
 <img width="1274" alt="Captura de pantalla 2023-01-24 a las 14 32 39" src="https://user-images.githubusercontent.com/1103229/214310842-d91ca7f7-af1c-47a5-9345-14e565fbc842.png">
 
+## Barra navegación (Atleta)
+
+Navbar dinámica donde aparece una alerta en el caso de que no tengas una suscripción activa.
+
+<img width="646" alt="Captura de pantalla 2023-01-24 a las 14 49 17" src="https://user-images.githubusercontent.com/1103229/214312323-2940fad0-64b9-47cd-9655-eb94edeca5ac.png">
+
+## Barra navegación (Administrador/Propietario centro deportivo)
+
+Navbar con las secciones disponibles para el administrador o propietario con un botón para salir de este.
+
+<img width="646" alt="Captura de pantalla 2023-01-24 a las 14 50 04" src="https://user-images.githubusercontent.com/1103229/214312658-4c8cf855-81b8-4613-8a8e-8ab45070b6b9.png">
+
 #  7. Diagrama
 
 ![CrossPerformanceBgLess](https://user-images.githubusercontent.com/1103229/214306502-be283c88-1b54-4e1e-bfcc-3c67c00b6560.png)
