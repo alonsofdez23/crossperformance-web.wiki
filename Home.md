@@ -117,6 +117,24 @@ Pasarela de pago por modalidad de suscripción. Podrá agregar métodos de pago 
 
 ![localhost_8000_billing](https://user-images.githubusercontent.com/1103229/213580422-09e021d1-c08e-45ea-8a5e-87fb911c49bc.png)
 
+## Usuarios (Administrador/Propietario centro deportivo)
+
+Listado de usuarios con sus respectivos roles donde añadirles o asignarles roles además de crear usuarios o borrarlos.
+
+<img width="1274" alt="Captura de pantalla 2023-01-24 a las 14 27 59" src="https://user-images.githubusercontent.com/1103229/214308906-46403568-4c6b-4d85-a031-a5bb21dcc9c0.png">
+
+## Roles (Administrador/Propietario centro deportivo)
+
+Listado de roles con sus usuarios asignados con posibilidad a crear nuevos roles o eliminarlos.
+
+<img width="1274" alt="Captura de pantalla 2023-01-24 a las 14 28 23" src="https://user-images.githubusercontent.com/1103229/214309246-3b5b8f89-fa2f-47ad-8834-3b7b4032dc4d.png">
+
+## Calendario (Administrador/Propietario centro deportivo)
+
+Calendario donde definir horarios de clases impartidas o borrar estas. Asignación de clases con sistema de drag and drop con un listado de monitores y propietarios.
+
+<img width="1274" alt="Captura de pantalla 2023-01-24 a las 14 32 39" src="https://user-images.githubusercontent.com/1103229/214310842-d91ca7f7-af1c-47a5-9345-14e565fbc842.png">
+
 #  7. Diagrama
 
 ![CrossPerformanceBgLess](https://user-images.githubusercontent.com/1103229/214306502-be283c88-1b54-4e1e-bfcc-3c67c00b6560.png)
