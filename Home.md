@@ -153,7 +153,7 @@ Navbar con las secciones disponibles para el administrador o propietario con un 
 
 # 8. Decisiones adoptadas
 
-* Cada sección de la aplicación es single page apoyándome en `AlpineJS` y `Livewire` haciendo la experiencia de usuario mucho más fluida e intuitiva.
+* Cada sección de la aplicación es single page apoyándome en [Alpine.js](https://alpinejs.dev/) y [Livewire](https://laravel-livewire.com/) haciendo la experiencia de usuario mucho más fluida e intuitiva.
 * Uso de la librería [Pikaday](https://pikaday.com/) junto con [Moment.js](https://momentjs.com/) para el manejo de datetimes.
 * Uso de la librería [Laravel Echo](https://github.com/laravel/echo) a través de la API de [Pusher](https://pusher.com/) para establecer comunicación bidireccional a través de websockets.
 * Implementado sistema de [colas de Laravel](https://laravel.com/docs/9.x/queues) para eliminar el delay en el renderizado del chat.
