@@ -159,3 +159,16 @@ Navbar con las secciones disponibles para el administrador o propietario con un 
 * Implementado sistema de [colas de Laravel](https://laravel.com/docs/9.x/queues) para eliminar el delay en el renderizado del chat.
 * Uso de la API de [Stripe](https://stripe.com/docs/api) con el paquete de [Laravel Cashier](https://laravel.com/docs/9.x/billing) para implementar la pasarela de pago.
 * Generación de facturas con la librería [Dompdf](https://github.com/dompdf/dompdf).
+* Uso de la librería [FullCalendar](https://fullcalendar.io/) para manejar el horario de clases de manera sencilla, rápida e intuitiva con su alto grado de personalización.
+
+# 9. Dificultades encontradas
+
+Al tener la idea previa de la aplicación muy definida me vi prácticamente obligado al uso de librerías externas y paquetes de Laravel para implementar lo más fiel posible mi concepto de la aplicación. Esto me ha llevado a gastar gran parte del tiempo total invertido en estar constantemente recurriendo a la documentación de APIs, librerías y paquetes de Laravel. Ha sido complicado buscar una sinergia entre ciertas versiones de algunas librerías y buscar la manera de usarlo en conjunto con Livewire.
+
+Asegurar la consistencia en el uso de timestamp de la base de datos al manejar estos desde diversas librerías implementadas en el proyecto ha sido dificultoso, aunque la librería de [Carbon](https://carbon.nesbot.com/) me ha facilitado el trabajo.
+
+También fue complicado hacer el servicio de mensajería en tiempo real con el uso de [Laravel Echo](https://github.com/laravel/echo) y la API de [Pusher](https://pusher.com/).
+
+Fue dificultoso elegir como usar la librería de [FullCalendar](https://fullcalendar.io/) de entre todas las posibilidades que te ofrece para finalmente optar por un sistema de drag and drop para que fuera más intuitivo y que no fuera tedioso definir múltiples clases en el calendario.
+
+# 10. Conclusiones
