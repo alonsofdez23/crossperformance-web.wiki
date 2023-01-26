@@ -172,3 +172,9 @@ También fue complicado hacer el servicio de mensajería en tiempo real con el u
 Fue dificultoso elegir como usar la librería de [FullCalendar](https://fullcalendar.io/) de entre todas las posibilidades que te ofrece para finalmente optar por un sistema de drag and drop para que fuera más intuitivo y que no fuera tedioso definir múltiples clases en el calendario.
 
 # 10. Conclusiones
+
+Me ha gustado bastante descubrir las posibilidades que te brinda un framework como Laravel para desarrollar tu aplicación e implementar ideas complejas con relativa facilidad gracias a sus paquetes y compatibilidad con librerías.
+
+Dado que he trabajado en el sector y conozco a muchos propietarios de centros deportivos sé de primera mano las carencias de estos y funcionalidades de las que carecen las aplicaciones que usan. Es por esto que me ha quedado por implementar muchas funciones que por falta de tiempo y experiencia no están presentes en el proyecto. A pesar de esto, la función principal y crucial para la gestión de clases la cumple de manera sencilla e intuitiva para propietarios y clientes.
+
+Aprendí bastante en el transcurso del desarrollo de la aplicación y ha sido satisfactorio ver cómo la aplicación podría ser útil para su uso real.
