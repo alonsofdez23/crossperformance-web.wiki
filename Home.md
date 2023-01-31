@@ -103,7 +103,7 @@ Menú inicial donde se muestra las secciones de la aplicación.
 
 Listado de clases ordenados por horas y paginados por días. En cada hora de clase aparecerá el monitor que la imparte, número de plazas disponibles y entrenamiento vinculado a este si lo tuviera. Se listan los atletas apuntados a cada clase con sus respectivos avatares y tiene un botón dinámico que dejará apuntarse a los atletas si hay vacantes en la clase y si aún no ha comenzado o pasado la clase.
 
-<img width="1280" alt="Captura de pantalla 2023-01-31 a las 17 47 26" src="https://user-images.githubusercontent.com/1103229/215828274-1133718f-793e-4c5a-9f8c-c4a7c4316d0c.png">
+<img width="1280" alt="Captura de pantalla 2023-01-31 a las 17 50 50" src="https://user-images.githubusercontent.com/1103229/215828825-5300db19-ad29-44f0-a215-b87fd8ba92d3.png">
 
 ## Chat
 
