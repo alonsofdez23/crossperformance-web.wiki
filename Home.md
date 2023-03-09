@@ -41,11 +41,11 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 
 ## Requisitos
 
-* PHP 8.0.22
-* Composer 2.2.9
-* NodeJS 17.3.0
-* NPM 8.3.0
-* PostgreSQL 12.12
+* PHP 8.2.3
+* Composer 2.5.4
+* NodeJS 19.7.0
+* NPM 9.5.0
+* PostgreSQL 14.7
 
 ## Instalación
 
