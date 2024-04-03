@@ -64,6 +64,10 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 
 `npm run dev`
 
+* Copiamos .env
+
+`cp .env.example .env`
+
 * Generar key
 
 `php artisan key:generate`
