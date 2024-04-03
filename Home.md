@@ -41,6 +41,7 @@ Como usuario poder rellenar y actualizar sus datos personales, reservar horas de
 
 ## Requisitos
 
+* Laravel Framework 9.48.0
 * PHP 8.2.3
 * Composer 2.5.4
 * NodeJS 19.7.0
